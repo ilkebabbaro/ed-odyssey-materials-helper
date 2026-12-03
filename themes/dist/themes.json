@@ -1,0 +1,38 @@
+{
+  "cockpit": {
+    "title": "Cockpit HUD",
+    "font": "Play",
+    "font_files": [
+      "Play/Play-Regular.ttf",
+      "Play/Play-Bold.ttf"
+    ],
+    "accent": "#ff7100"
+  },
+  "odyssey": {
+    "title": "Odyssey Concourse",
+    "font": "Titillium Web",
+    "font_files": [
+      "TitilliumWeb/TitilliumWeb-Regular.ttf",
+      "TitilliumWeb/TitilliumWeb-Bold.ttf"
+    ],
+    "accent": "#ff8c2b"
+  },
+  "galmap": {
+    "title": "Galaxy Map",
+    "font": "Chakra Petch",
+    "font_files": [
+      "ChakraPetch/ChakraPetch-Regular.ttf",
+      "ChakraPetch/ChakraPetch-Bold.ttf"
+    ],
+    "accent": "#3ccfff"
+  },
+  "silent": {
+    "title": "Silent Running",
+    "font": "Rajdhani",
+    "font_files": [
+      "Rajdhani/Rajdhani-Regular.ttf",
+      "Rajdhani/Rajdhani-Bold.ttf"
+    ],
+    "accent": "#e0782f"
+  }
+}

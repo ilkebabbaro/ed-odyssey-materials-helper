@@ -1,0 +1,64 @@
+/* ---- structural layer: fonts, tabs, headers, inputs ---------------------- */
+.root{-fx-font-family:"{{font}}";accent_color:{{accent}};-fx-accent:{{accent}};-fx-focus-color:{{accent}};-fx-faint-focus-color:transparent;-fx-selection-bar:{{accent_lo}};-fx-selection-bar-non-focused:{{raised2}};-fx-highlight-fill:{{accent_lo}};-fx-highlight-text-fill:{{text}};}
+
+/* side tabs (main, on foot, ships, other, settings) */
+.tab-pane > .tab-header-area > .tab-header-background{-fx-background-color:{{header}} !important;}
+.tab-pane > .tab-header-area > .headers-region > .tab{-fx-background-color:transparent !important;-fx-border-color:transparent !important;-fx-border-width:0 !important;-fx-background-radius:0 !important;}
+.tab-pane > .tab-header-area > .headers-region > .tab:hover{-fx-background-color:{{accent_a10}} !important;}
+.tab-pane > .tab-header-area > .headers-region > .tab > .tab-container > .tab-label{-fx-text-fill:{{dim}} !important;}
+.tab-pane > .tab-header-area > .headers-region > .tab:hover > .tab-container > .tab-label{-fx-text-fill:{{accent_hi}} !important;}
+/*<tab:fill>*/
+.tab-pane > .tab-header-area > .headers-region > .tab:selected{-fx-background-color:{{accent}} !important;}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected > .tab-container > .tab-label{-fx-text-fill:{{on_accent}} !important;}
+/*</tab>*/
+/*<tab:bar>*/
+.tab-pane > .tab-header-area > .headers-region > .tab:selected{-fx-background-color:{{accent}},{{raised}} !important;-fx-background-insets:0,0.25em 0 0 0 !important;}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected > .tab-container > .tab-label{-fx-text-fill:{{text}} !important;}
+/*</tab>*/
+/*<tab:outline>*/
+.tab-pane > .tab-header-area > .headers-region > .tab:selected{-fx-background-color:{{accent}},{{accent_lo}} !important;-fx-background-insets:0,1 !important;}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected > .tab-container > .tab-label{-fx-text-fill:{{accent_hi}} !important;}
+/*</tab>*/
+
+/* accordion menus (engineer unlocks, grades, modules...) */
+.titled-pane > .title{-fx-background-color:{{line}},{{raised}};-fx-background-insets:0,0 0 1 0;-fx-background-radius:0;}
+.titled-pane > .title:hover{-fx-background-color:{{accent}},{{raised2}};-fx-background-insets:0,0 0 1 0;}
+.titled-pane > .title > .text{-fx-fill:{{text}};}
+.titled-pane:expanded > .title > .text{-fx-fill:{{heading}};}
+.titled-pane > .title > .arrow-button,.titled-pane > .title:hover > .arrow-button{-fx-background-color:transparent;}
+.titled-pane > .title > .arrow-button > .arrow{-fx-background-color:{{accent}};}
+
+/* headings */
+.material-total-name,.row-name,.settings-header{-fx-text-fill:{{heading}} !important;}
+
+/* buttons */
+.button,.toggle-button,.menu-button,.split-menu-button{-fx-background-radius:{{radius}};-fx-border-radius:{{radius}};}
+.button,.toggle-button{border_hover_color:{{accent}};border_hover_default_color:{{accent_hi}};border_hover_selected_color:{{accent_hi}};focus_ring_border_color:{{accent}};background_pressed_color:{{accent_lo}};}
+.menu-button{menu_border_hover_color:{{accent}};menu_button_pressed_color:{{accent_lo}};}
+
+/* text fields and combo boxes stay dark when focused */
+.text-input{background_focused_color:{{raised}};text_focused_color:{{text}};border_hover_color:{{accent_a45}};highlight_color:{{accent_lo}};-fx-background-radius:{{radius}};-fx-border-radius:{{radius}};}
+.text-input:focused{-fx-border-color:{{accent}};}
+.combo-box-base{border_hover_color:{{accent_a45}};border_focused_color:{{accent}};combo_box_editable_focused_background_color:{{raised}};combo_box_editable_focused_arrow_color:{{text}};arrow_color:{{accent}};-fx-background-radius:{{radius}};-fx-border-radius:{{radius}};}
+.combo-box-popup{list_cell_hover_color:{{raised2}};list_cell_border_color:{{line}};}
+
+/* lists and tables */
+.list-view,.table-view,.tree-view,.tree-table-view,.combo-box-popup{cell_hover_color:{{raised2}};cell_selected_unfocused_color:{{raised2}};}
+
+/* check boxes, switches */
+.check-box{box_border_hover_color:{{accent}};focus_ring_color:{{accent}};}
+.toggle-switch{unselected_border_hover_color:{{accent}};thumb_unselected_hover_color:{{accent_hi}};}
+
+/* scroll bars: thin, accent on hover */
+.scroll-bar{thumb_color:{{line}};thumb_hover_color:{{accent}};thumb_pressed_color:{{accent_hi}};track_color:{{base}};inc_dec_button_color:{{base}};inc_dec_button_hover_color:{{raised2}};arrow_color:{{muted}};}
+.scroll-bar > .thumb{-fx-background-radius:{{radius}};}
+
+/* tooltips and popups: flat, outlined, no shadow */
+.tooltip{-fx-background-color:{{line}},{{header}};-fx-background-insets:0,1;-fx-effect:null;}
+
+/* status bar */
+.bottombar{-fx-background-color:{{header}};-fx-border-color:{{bar_line}} !important;}
+
+/* ControlsFX pop-overs (material tooltips): flat, no drop shadow. The shadow
+   widens the pop-up window, and without a compositor that margin shows white. */
+.popover > .border{-fx-fill:{{header}} !important;-fx-stroke:{{frame}} !important;-fx-stroke-width:1 !important;-fx-effect:null !important;}
