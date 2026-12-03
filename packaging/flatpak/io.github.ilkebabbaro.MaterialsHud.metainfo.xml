@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ilkebabbaro.MaterialsHud</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://github.com/jixxed/ed-odyssey-materials-helper/blob/main/EULA.MD</project_license>
+  <name>Materials HUD</name>
+  <summary>EDOMH with Elite Dangerous style HUD themes</summary>
+  <summary xml:lang="it">EDOMH con temi HUD in stile Elite Dangerous</summary>
+  <developer id="io.github.ilkebabbaro">
+    <name>ilkebabbaro</name>
+  </developer>
+  <description>
+    <p>An unofficial, locally built wrapper for Elite Dangerous Odyssey Materials Helper (EDOMH). It runs the official release unmodified, checked against its published SHA-256, and styles it through the app's own custom stylesheet.</p>
+    <p xml:lang="it">Un wrapper non ufficiale, costruito in locale, per Elite Dangerous Odyssey Materials Helper (EDOMH). Avvia la release ufficiale senza modifiche, verificata con il suo SHA-256 pubblicato, e la personalizza con il foglio di stile previsto dall'app stessa.</p>
+    <p>Four HUD themes are included: Cockpit HUD, Odyssey Concourse, Galaxy Map and Silent Running. Pick one from the launcher's right-click menu.</p>
+    <p xml:lang="it">Include quattro temi HUD: Cockpit HUD, Odyssey Concourse, Galaxy Map e Silent Running. Si scelgono dal menu del tasto destro dell'icona.</p>
+    <p>Not affiliated with the EDOMH authors or with Frontier Developments. Elite Dangerous and Odyssey are trademarks of Frontier Developments plc.</p>
+    <p xml:lang="it">Non affiliato con gli autori di EDOMH né con Frontier Developments. Elite Dangerous e Odyssey sono marchi di Frontier Developments plc.</p>
+  </description>
+  <launchable type="desktop-id">io.github.ilkebabbaro.MaterialsHud.desktop</launchable>
+  <url type="homepage">https://github.com/ilkebabbaro/ed-odyssey-materials-helper</url>
+  <url type="bugtracker">https://github.com/ilkebabbaro/ed-odyssey-materials-helper/issues</url>
+  <categories>
+    <category>Game</category>
+  </categories>
+  <keywords>
+    <keyword>Elite Dangerous</keyword>
+    <keyword>Odyssey</keyword>
+    <keyword>EDOMH</keyword>
+    <keyword>engineers</keyword>
+    <keyword>materials</keyword>
+  </keywords>
+  <provides>
+    <binary>materials-hud</binary>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VERSION@" date="@DATE@">
+      <description>
+        <p>EDOMH @EDOMH_VERSION@ with four HUD themes and lighter JVM settings.</p>
+        <p xml:lang="it">EDOMH @EDOMH_VERSION@ con quattro temi HUD e impostazioni JVM più leggere.</p>
+      </description>
+    </release>
+  </releases>
+</component>

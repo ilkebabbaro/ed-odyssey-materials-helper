@@ -1,0 +1,41 @@
+[Desktop Entry]
+Type=Application
+Name=Materials HUD
+GenericName=Elite Dangerous materials companion
+GenericName[it]=Materiali per Elite Dangerous
+Comment=The official EDOMH release with Elite Dangerous style HUD themes (unofficial wrapper)
+Comment[it]=La release ufficiale di EDOMH con temi HUD in stile Elite Dangerous (wrapper non ufficiale)
+Exec=materials-hud %u
+Icon=io.github.ilkebabbaro.MaterialsHud
+Terminal=false
+Categories=Game;
+Keywords=Elite;Dangerous;Odyssey;EDOMH;engineers;materials;blueprints;
+Keywords[it]=Elite;Dangerous;Odyssey;EDOMH;ingegneri;materiali;progetti;
+MimeType=x-scheme-handler/edomh;
+StartupNotify=true
+Actions=cockpit;odyssey;galmap;silent;original;
+
+[Desktop Action cockpit]
+Name=Theme: Cockpit HUD
+Name[it]=Tema: Cockpit HUD
+Exec=materials-hud --theme=cockpit
+
+[Desktop Action odyssey]
+Name=Theme: Odyssey Concourse
+Name[it]=Tema: Odyssey Concourse
+Exec=materials-hud --theme=odyssey
+
+[Desktop Action galmap]
+Name=Theme: Galaxy Map
+Name[it]=Tema: Galaxy Map
+Exec=materials-hud --theme=galmap
+
+[Desktop Action silent]
+Name=Theme: Silent Running
+Name[it]=Tema: Silent Running
+Exec=materials-hud --theme=silent
+
+[Desktop Action original]
+Name=Original theme
+Name[it]=Tema originale
+Exec=materials-hud --theme=original
